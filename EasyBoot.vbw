@@ -1,0 +1,6 @@
+frmMain = 66, 87, 665, 513, C, 22, 29, 621, 455, C
+modMain = 44, 58, 643, 484, C
+modRebuildIcons = 22, 29, 621, 455, C
+modShutdown = 44, 58, 643, 484, C
+modSystem = 66, 87, 665, 513, C
+frmIconRebuilder = 88, 116, 687, 542, C, 66, 87, 665, 513, C
